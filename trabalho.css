@@ -1,0 +1,28 @@
+/*cabeçalho*/
+header img {
+    height: 70px;
+    width: 70px;
+}
+    
+
+/*Conteudo principal*/
+
+main{
+    min-width: 500px;
+}
+
+/*banner*/
+#section-banners img {
+    height: 500px;
+}
+
+/*Rodapé*/
+
+footer {
+    text-align: center;
+}
+
+footer p {
+    font-weight: bold;
+    padding: 10px;
+}
